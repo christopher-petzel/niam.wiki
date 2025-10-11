@@ -33,7 +33,7 @@ When everything is setup and running, expect the time to boot after powering on 
 
 # Raspberry Pi OS Installation and Configuration
 
-1. Use the utility of your choice to burn the Raspberry Pi OS image to an 8 GB or larger micro SD card.
+1. Use the utility of your choice to burn the <a href="https://downloads.raspberrypi.com/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2025-10-02/2025-10-01-raspios-bookworm-armhf-lite.img.xz" target="_blank"> Raspberry Pi OS image</a> to an 8 GB or larger micro SD card.
 1. Connect a keyboard and monitor to your Raspberry Pi Zero 2 W and boot the Pi with the micro SD card.
 1. Once the system boots to the configuration utility, enter the following data:
 1. <code>Keyboard layout</code>: If you are in the US, select <code>Other</code> then select <code>English (US)</code>. This changes the list to US keyboards. Use the same procedure to list keyboards in your country if not in the US.
