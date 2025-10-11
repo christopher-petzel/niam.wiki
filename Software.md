@@ -47,34 +47,36 @@ When everything is setup and running, expect the time to boot after powering on 
    1. In the next menu, select option <code>S1 Wireless LAN</code> and press Enter.
    1. Select the country in which the RPi is to be used from <code>Select your country from the list</code> then press Enter.
    1. You will see <code>Wireless LAN country set to [your country two letter code]</code>. Press Enter.
-   1. At <code>Please enter SSID</code>, enter the SSID of your Wifi network and press Enter.
-   1. At <code>Please enter passphrase, leave it empty if none</code>, enter your Wifi network passphrase and press Enter.
+   1. <code>Please enter SSID</code>: Enter the SSID of your Wifi network and press Enter.
+   1. <code>Please enter passphrase, leave it empty if none</code>: Enter your Wifi network passphrase and press Enter.
 1. Back at the main menu, select option <code>1 System Options</code> and press Enter.
 1. In the next menu, select option <code>S4 Hostname</code> and press Enter.
    1. An instructional note will display. Press Enter.
-   1. at <code>Please enter a hostname</code>, remove the pre-populated hostname. Type <code>nabuia</code> and press Enter.
-1. Back at the main menu, select option 3 Interface Options and press Enter.
-1. In the next menu, select option I1 SSH and press Enter.
-   1. Would you like the SSH server to be enabled? Press Tab until <Yes> is selected then press Enter.
-   1. Your SSH server is enabled Press Enter.
-1. Back at the main menu, select option 5 Localization Options and press Enter.
-1. In the next menu, select option L2 Timezone and press Enter.
-   1. Geographic area: Select your primary geographic area and press Enter.
-      1.For US, select US and not Americas.
-   1. Time zone: Select your timezone and press Enter.
-1. Back at the main menu, press Tab until is <Finish> is selected, then press Enter.
-1. Would you like to reboot now? Press Enter to reboot.
-1. When prompted, log into the Pi.
-1. Obtain the current Pi IP address and make a note of it.
-   1. Type ip a and press Enter.
-   1. Find the inet value under the wlan0 heading.
-   1. The IP is the address between inet and /
-1. From this point forward, it is possible to finish the configuration by using SSH to connect to the Pi but it is not necessary. How to connect to the Pi via SSH is beyond the scope of this document.
+   1. <code>Please enter a hostname</code>: Remove the pre-populated hostname. Type <code>nabuia</code> and press Enter.
+1. Back at the main menu, select option <code>3 Interface Options</code> and press Enter.
+1. In the next menu, select option <code>I1 SSH</code> and press Enter.
+   1. <code>Would you like the SSH server to be enabled?</code>: Press Tab until <code>Yes</code> is selected then press Enter.
+   1. <code>Your SSH server is enabled</code>: Press Enter.
+1. Back at the main menu, select option <code>5 Localization Options</code> and press Enter.
+1. In the next menu, select option <code>L2 Timezone</code> and press Enter.
+   1. <code>Geographic area</code>: Select your primary geographic area and press Enter.
+      1.For US, select <code>US</code> and not <code>Americas</code>.
+   1. <code>Time zone</code>: Select your timezone and press Enter.
+1. Back at the main menu, press Tab until is <code>Finish</code> is selected, then press Enter.
+1. <code>Would you like to reboot now?</code> Press Enter to reboot.
+1. When prompted, log into the RPi.
+1. Obtain the current RPi IP address and make a note of it.
+   1. Type <code>ip a</code> and press Enter.
+   1. Find the <code>inet</code> value under the <code>wlan0</code> heading.
+   1. The IP is the address between <code>inet</code> and <code>/</code>
+1. From this point forward, it is possible to finish the configuration by using SSH to connect to the RPi, but it is not necessary. How to connect to the RPi via SSH is beyond the scope of this document.
 1. Apply all updates using these two commands:
    1. If you have never had problems updating a Pi:
-      1. Type sudo apt update and press Enter.
-      1. Type sudo apt -y dist-upgrade and press Enter.
-   1. Alternatively, if you have previously had problems with the hostname archive.raspberrypi.com resolving to an IPv6 address when you do not use IPv6, or have had update problems when updating a clean Pi build and don’t know why:
-      1. Type sudo apt -o Acquire::ForceIPv4=true update and press Enter.
-      1. Type sudo apt -o Acquire::ForceIPv4=true -y dist-upgrade and press Enter.
+      1. Type <code>sudo apt update</code> and press Enter.
+      1. Type <code>sudo apt -y dist-upgrade</code> and press Enter.
+   1. Alternatively, if you have previously had problems with the hostname <code>archive.raspberrypi.com</code> resolving to an IPv6 address when you do not use IPv6, or have had update problems when updating a clean RPi build and don’t know why:
+      1. Type <code>sudo apt -o Acquire::ForceIPv4=true update</code> and press Enter.
+      1. Type <code>sudo apt -o Acquire::ForceIPv4=true -y dist-upgrade</code> and press Enter.
+      1. Type <code>sudo apt update</code> and press Enter.
+      1. Type <code>sudo apt -y dist-upgrade</code> and press Enter.
    1. Updates can take a long time and appear to stop. Don’t panic, just wait. Writing to SD card can be slow. Writing to a slow SD card can be brutally slow.
