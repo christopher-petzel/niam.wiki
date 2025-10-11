@@ -30,7 +30,7 @@ when to type and to press Enter.
 1. Determine where the SD card is mounted in the filesystem.
    1. For example, I would find the SD card (and therefore the rootfs partition), in <code>/media/christopher/rootfs</code>. My Linux distribution auto-mounts partitions in <code>/media</code>, my username is <code>christopher</code>, and the partition name is <code>rootfs</code>.
 1. For these instructions, I will be using [mount path] to define the path to rootfs. Replace [mount path] with your mount path to </code>/rootfs</code>.
-1. Change the working directory to the location where Wifi configuration is stored.
+1. Change the working directory to the location where Wifi configurations are stored.
    1. <code>cd /[mount path]/rootfs/etc/NetworkManager/system-connections</code>
 1. There will be an existing Wifi configuration file, ending with the file extension <code>.nmconnection</code>. List the files in the directory to find it.
    1. <code>ls</code>
