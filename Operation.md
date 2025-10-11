@@ -57,11 +57,4 @@ the path to rootfs. Replace [mount path] with your mount path to </code>/rootfs<
 
 Upon boot, the RPi will connect to an available configured Wifi. If the newly added Wifi configuration is the only available Wifi, then it will connect. If multiple configured Wifi connections are available, the RPi will connect to what it determines to be the best connection, so you might need to arrange to disable other configured Wifi access points to test the new configuration on the RPi.
 
-Multiple <code>.nmconnection</code> configuration files can exist, and the Pi will
-connect to the best configured Wifi that is available.
-These Wifi instructions may seem different than what has been done
-4/24/25, 21:04Blog – Petzel
-16 of 51
-https://web.archive.org/web/20241207125935/https://pe...
-in the past. Raspberry Pi OS moved to the Network Manager style of
-configuration file starting with the Bookworm distribution.
+Multiple <code>.nmconnection</code> configuration files can exist, and the RPi will connect to the best configured Wifi that is available. These Wifi instructions may seem different than what has been done in the past. Raspberry Pi OS moved to the Network Manager style of configuration file starting with the Bookworm distribution.
