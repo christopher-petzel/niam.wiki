@@ -98,20 +98,17 @@ When everything is setup and running, expect the time to boot after powering on 
    1. Type <code>sudo reboot</code> and press Enter.
 1. When prompted, log into the RPi.
 1. Start the Internet Adapter to create the configuration files, then exit it.
-   1. Type ./linux-arm/NABU-Internet-Adapter-84 and
-press Enter to start the Internet Adapter.
-   1. [ Settings ] will be selected. Press Enter.
-   1. In the Settings screen, press Tab until [ Save ] is selected,
-then press Enter.
-   1. Back on the main screen, press Tab until [ Download All
-Things ] is selected then press Enter.
-      1. Download resources to local cache folder for offline usage? [ Yes (approx 400mb) ] will be selected. Press Enter.
-   1. A file named allYourBase.zip will download without a progress indicator. When the download is finished, the individual files will extract showing a progress indicator.
+   1. Type <code>./linux-arm/NABU-Internet-Adapter-84</code> and press Enter to start the Internet Adapter.
+   1. <code>Settings</code> will be selected. Press Enter.
+   1. In the Settings screen, press Tab until <code>Save</code> is selected, then press Enter.
+   1. Back on the main screen, press Tab until <code>Download All Things</code> is selected, then press Enter.
+      1. <code>Download resources to local cache folder for offline usage?</code>: <code>Yes (approx 400mb)</code> will be selected. Press Enter.
+   1. A file named <code>allYourBase.zip</code> will download without a progress indicator. When the download is finished, the individual files will extract showing a progress indicator.
    1. Don’t panic if it appears the extraction has stopped. Writing to the SD card is slow.
-   1. The extraction is finished when you see Extracting all things took [time for extraction].
-   1. Press Tab until Exit is selected, then press Enter.
-1. Edit the Internet Adapater configuration file.
-   1. Type nano 'NABU Internet Adapter/config.xml' and press Enter.
+   1. The extraction is finished when you see <code>Extracting all things took [time for extraction]</code>.
+   1. Press Tab until <code>Exit</code> is selected, then press Enter.
+1. Edit the Internet Adapter configuration file.
+   1. Type <code>nano 'NABU Internet Adapter/config.xml'</code> and press Enter.
    1. Find the line <COM_Port /> and replace it with <COM_Port>/dev/ttyUSB0</COM_Port>
    1. Find the following tags and edit the value between them to the following values:
       1. <AutoStartSerialServer> change the value to true
