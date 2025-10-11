@@ -61,5 +61,5 @@ The following combinations of the Raspberry Pi OS release and RetroNET Internet 
 
 | Raspberry Pi OS release | RetroNET Internet Adapter release |
 |---|---|
-|Bookworm|February 7, 2025|
-|Bookworm|February 7, 2025|
+|Lite (32-bit) Debian Bookworm 2025-10-01|2025.02.07.00|
+|Lite (32-bit) Debian Bookworm 2024-03-15|2024.05.18.00|
