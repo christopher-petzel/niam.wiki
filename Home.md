@@ -10,22 +10,22 @@ These instructions create a self-starting, headless NABU RetroNET Internet Adapt
 
 The hardware instructions document how to physically mount and connect a Raspberry Pi Zero 2 W to the NABU internally, using a TTL to USB adapter.
 
-View the [[Hardware]] instructions.
+View the [[Hardware]] page.
 
 # Software
 
 The software instructions document how to install Raspberry Pi OS, the RetroNET Internet Adapter application and configure the software.
 
-View the [[Software]] instructions.
+View the [[Software]] page.
 
 # Operation
 
 There are some additional procedures for operating the NIAM.
 
-View the [[Operation]] information.
+View the [[Operation]] page.
 
 # Troubleshooting
 
 Some basic troubleshooting procedures have been identified.
 
-[[Troubleshooting]] 
+View the [[Troubleshooting]] page.
