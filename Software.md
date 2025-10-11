@@ -85,11 +85,9 @@ Pressing the RESET button the NABU will restart the Internet Adapter but will no
       1. Type <code>sudo apt update</code> and press Enter.
       1. Type <code>sudo apt -y dist-upgrade</code> and press Enter.
    1. Updates can take a long time and appear to stop. Don’t panic, just wait. Writing to SD card can be slow. Writing to a slow SD card can be brutally slow.
-1. When updates are complete, reboot the RPi.
 
 # NABU RetroNet Internet Adapter Installation and Configuration
 
-1. Log into the RPi.
 1. Install an additional package which is required for the Internet Adapter.
    1. Type <code>sudo apt install -y libc6-dev</code> and press Enter.
       1. This may already be installed, but attempt to install it to make sure.
