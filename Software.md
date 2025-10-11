@@ -36,23 +36,23 @@ When everything is setup and running, expect the time to boot after powering on 
 1. Use the utility of your choice to burn the Raspberry Pi OS image to an 8 GB or larger micro SD card.
 1. Connect a keyboard and monitor to your Raspberry Pi Zero 2 W and boot the Pi with the micro SD card.
 1. Once the system boots to the configuration utility, enter the following data:
-1. Keyboard layout: If you are in the US, select Other then select English (US). This changes the list to US keyboards. Use the same procedure to list keyboards in your country if not in the US.
-1. Back at the Keyboard layout list, select English (US) at the top of the list, then press Enter.
-1. Please enter new username: Type nabuia then press Enter.
-1. Please set a password for nabuia: Type a password you would like to use, then press Enter.
-1. Please confirm the password: Type the same password again, then press Enter.
-1. At the login prompt, login using the username nabuia and the just created password.
-1. Begin the OS configuration by typing sudo raspi-config and press Enter. You will now see the Raspberry Pi Software Configuration Tool menu.
-1. Select option 1 System Options and press Enter.
-   1. In the next menu, select option S1 Wireless LAN and press Enter.
-   1. Select the country in which the Pi is to be used Select your country from the list then press Enter.
-   1. You will see Wireless LAN country set to {your country two letter code}. Press Enter.
-   1. Please enter SSID Enter the SSID of your Wifi network and press Enter.
-   1. Please enter passphrase. Leave it empty if none. Enter your Wifi network passphrase and press Enter.
-1. Back at the main menu, select option 1 System Options and press Enter.
-1. In the next menu, select option S4 Hostname and press Enter.
+1. <code>Keyboard layout</code>: If you are in the US, select <code>Other</code> then select <code>English (US)</code>. This changes the list to US keyboards. Use the same procedure to list keyboards in your country if not in the US.
+1. Back at the Keyboard layout list, select <code>English (US)</code> at the top of the list, then press Enter.
+1. <code>Please enter new username</code>: Type <code>nabuia</code> then press Enter.
+1. <code>Please set a password for nabuia</code>: Type a password you would like to use, then press Enter.
+1. <code>Please confirm the password</code>: Type the same password again, then press Enter.
+1. At the login prompt, login using the username <code>nabuia</code> and the just created password.
+1. Begin the OS configuration by typing <code>sudo raspi-config</code >and press Enter. You will now see the Raspberry Pi Software Configuration Tool menu.
+1. Select option <code>1 System Options</code> and press Enter.
+   1. In the next menu, select option <code>S1 Wireless LAN</code> and press Enter.
+   1. Select the country in which the RPi is to be used from <code>Select your country from the list</code> then press Enter.
+   1. You will see <code>Wireless LAN country set to [your country two letter code]</code>. Press Enter.
+   1. At <code>Please enter SSID</code>, enter the SSID of your Wifi network and press Enter.
+   1. At <code>Please enter passphrase, leave it empty if none</code>, enter your Wifi network passphrase and press Enter.
+1. Back at the main menu, select option <code>1 System Options</code> and press Enter.
+1. In the next menu, select option <code>S4 Hostname</code> and press Enter.
    1. An instructional note will display. Press Enter.
-   1. Please enter a hostname Remove the pre-populated hostname. Type nabuia and press Enter.
+   1. at <code>Please enter a hostname</code>, remove the pre-populated hostname. Type <code>nabuia</code> and press Enter.
 1. Back at the main menu, select option 3 Interface Options and press Enter.
 1. In the next menu, select option I1 SSH and press Enter.
    1. Would you like the SSH server to be enabled? Press Tab until <Yes> is selected then press Enter.
