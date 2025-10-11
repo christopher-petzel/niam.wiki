@@ -24,17 +24,17 @@ These instructions are written to configure Raspberry Pi OS using the raspi-conf
 
 These instructions are based on Raspberry Pi OS Lite (32-bit) Debian Bookworm, release date 2024-03-15 and NABU RetroNet’s Internet Adapter release 2024.05.18.00. The Internet Adapter software is in rapid development at the time of this writing. Some things may change in future releases and may not be reflected in these instructions.
 
-These instructions assume that all Pi commands are executed from the <code>nabuia</code> user’s home directory. This is where the user lands upon login, so as long as the working directory is not changed, there is no need to consider any additional path information in these
+These instructions assume that all RPi commands are executed from the <code>nabuia</code> user’s home directory. This is where the user lands upon login, so as long as the working directory is not changed, there is no need to consider any additional path information in these
 instructions.
 
 A USB hub is not required or recommended. The instructions are written so that the keyboard and RS422 to USB converter are not connected at the same time. If a USB hub is used, the device path of the RS422 to USB converter will not be /dev/ttyUSB0 and will change depending on what devices are connected via USB. You have been warned.
 
-When everything is setup and running, expect the time to boot after powering on to be about 35 seconds. When the RPi and NABU are given power at the same time, expect to see an <code>ADAPTER FAILURE</code> message on the NABU during the initial boot process. Once <code>PLEASE WAIT</code> is displayed on the NABU, the NABU has connected to the Internet Adapter on the Pi and will begin loading the RetroNET menu.
+When everything is setup and running, expect the time to boot after powering on to be about 35 seconds. When the RPi and NABU are given power at the same time, expect to see an <code>ADAPTER FAILURE</code> message on the NABU during the initial boot process. Once <code>PLEASE WAIT</code> is displayed on the NABU, the NABU has connected to the Internet Adapter on the RPi and will begin loading the RetroNET menu.
 
 # Raspberry Pi OS Installation and Configuration
 
 1. Use the utility of your choice to burn the <a href="https://downloads.raspberrypi.com/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2025-10-02/2025-10-01-raspios-bookworm-armhf-lite.img.xz" target="_blank"> Raspberry Pi OS image</a> to an 8 GB or larger micro SD card.
-1. Connect a keyboard and monitor to your Raspberry Pi Zero 2 W and boot the Pi with the micro SD card.
+1. Connect a keyboard and monitor to your Raspberry Pi Zero 2 W and boot the RPi with the micro SD card.
 1. Once the system boots to the configuration utility, enter the following data:
 1. <code>Keyboard layout</code>: If you are in the US, select <code>Other</code> then select <code>English (US)</code>. This changes the list to US keyboards. Use the same procedure to list keyboards in your country if not in the US.
 1. Back at the Keyboard layout list, select <code>English (US)</code> at the top of the list, then press Enter.
@@ -143,5 +143,5 @@ When everything is setup and running, expect the time to boot after powering on 
    1. Type <code>sudo systemctl start nabu_internet_adapter.service</code> and press Enter.
 1. Connect the RS4222 to USB converter to the RPi. This will require disconnecting the keyboard from USB. The Pi’s monitor may now be disconnected at any time.
 1. The NABU should now connect to the Internet Adapater, automatically running in the background.
-   1. It may be necessary to press the Reset button on the NABU if the NABU does not connect to the Pi after 30 seconds.
+   1. It may be necessary to press the Reset button on the NABU if the NABU does not connect to the RPi after 30 seconds.
    1. If pressing the Reset button on the NABU doesn’t help, power off and restart the RPi and the NABU. Sometimes the Internet Adapter service does not start as expected, even though the service is running.
