@@ -4,7 +4,7 @@ These instructions assume that the Raspberry Pi (RPi) Zero 2 W has been physical
 
 A Raspberry Pi Zero cannot be used because the RetroNET Internet Adapter requires ARM CPU version 8 or higher.
 
-These instructions are confirmed to work with specific versions of the Raspberry Pi OS and RetroNET Internet Adapter. Be sure to use the exact versions of software for best results.
+These instructions are confirmed to work with specific versions of the Raspberry Pi OS and RetroNET Internet Adapter. See the [[Operation#confirmed-raspberry-pi-os-and-retronet-internet-adapter-combinations]] page. Be sure to use the exact versions of software for best results.
 
 # Knowledge Prerequisites
 
@@ -22,10 +22,9 @@ It is not required to connect to the RPi via SSH for the basic setup. However, u
 
 These instructions are written to configure Raspberry Pi OS using the raspi-config tool. The Raspberry Pi Imager software’s Advanced Settings allow pre-configuration of some items however the Imager creates an encrypted Wifi password, which is not compatible with some Wifi access points. If using the Imager to write the Raspberry Pi OS image to SD card, do not attempt to pre-configure the OS. Follow these instructions instead.
 
-These instructions are based on Raspberry Pi OS Lite (32-bit) Debian Bookworm, release date 2024-03-15 and NABU RetroNet’s Internet Adapter release 2024.05.18.00. The Internet Adapter software is in rapid development at the time of this writing. Some things may change in future releases and may not be reflected in these instructions.
+These instructions are based on Raspberry Pi OS Lite (32-bit) Debian Bookworm, release date 2025-10-01 and NABU RetroNet’s Internet Adapter release 2025.02.07.00. Some things may change in future releases and may not be reflected in these instructions.
 
-These instructions assume that all RPi commands are executed from the <code>nabuia</code> user’s home directory. This is where the user lands upon login, so as long as the working directory is not changed, there is no need to consider any additional path information in these
-instructions.
+These instructions assume that all RPi commands are executed from the <code>nabuia</code> user’s home directory. This is where the user lands upon login, so as long as the working directory is not changed, there is no need to consider any additional path information in these instructions.
 
 A USB hub is not required or recommended. The instructions are written so that the keyboard and RS422 to USB converter are not connected at the same time. If a USB hub is used, the device path of the RS422 to USB converter will not be <code>/dev/ttyUSB0</code> and will change depending on what devices are connected via USB. You have been warned.
 
