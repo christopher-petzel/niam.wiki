@@ -27,7 +27,7 @@ These instructions are based on Raspberry Pi OS Lite (32-bit) Debian Bookworm, r
 These instructions assume that all RPi commands are executed from the <code>nabuia</code> user’s home directory. This is where the user lands upon login, so as long as the working directory is not changed, there is no need to consider any additional path information in these
 instructions.
 
-A USB hub is not required or recommended. The instructions are written so that the keyboard and RS422 to USB converter are not connected at the same time. If a USB hub is used, the device path of the RS422 to USB converter will not be /dev/ttyUSB0 and will change depending on what devices are connected via USB. You have been warned.
+A USB hub is not required or recommended. The instructions are written so that the keyboard and RS422 to USB converter are not connected at the same time. If a USB hub is used, the device path of the RS422 to USB converter will not be <code>/dev/ttyUSB0</code> and will change depending on what devices are connected via USB. You have been warned.
 
 When everything is setup and running, expect the time to boot after powering on to be about 35 seconds. When the RPi and NABU are given power at the same time, expect to see an <code>ADAPTER FAILURE</code> message on the NABU during the initial boot process. Once <code>PLEASE WAIT</code> is displayed on the NABU, the NABU has connected to the Internet Adapter on the RPi and will begin loading the RetroNET menu.
 
