@@ -54,3 +54,12 @@ when to type and to press Enter.
 Upon boot, the RPi will connect to an available configured Wifi. If the newly added Wifi configuration is the only available Wifi, then it will connect. If multiple configured Wifi connections are available, the RPi will connect to what it determines to be the best connection, so you might need to arrange to disable other configured Wifi access points to test the new configuration on the RPi.
 
 Multiple <code>.nmconnection</code> configuration files can exist, and the RPi will connect to the best configured Wifi that is available. These Wifi instructions may seem different than what has been done in the past. Raspberry Pi OS moved to the Network Manager style of configuration file starting with the Bookworm distribution.
+
+# Confirmed Raspberry Pi OS and RetroNET Internet Adapter Combinations
+
+The following combinations of the Raspberry Pi OS release and RetroNET Internet Adapter release have been confirmed to work together.
+
+| Raspberry Pi OS release | RetroNET Internet Adapter release |
+|---|---|
+|Bookworm|February 7, 2025|
+|Bookworm|February 7, 2025|
