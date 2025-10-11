@@ -111,27 +111,28 @@ When everything is setup and running, expect the time to boot after powering on 
    1. Type <code>nano 'NABU Internet Adapter/config.xml'</code> and press Enter.
    1. Find the line <code><COM_Port /></code> and replace it with <code><COM_Port>/dev/ttyUSB0</COM_Port></code>
    1. Find the following tags and edit the value between them to the following values:
-      1. <AutoStartSerialServer> change the value to true
-      1. <BaudRate5> change the value to 115200
+      1. <code><AutoStartSerialServer></code> change the value to <code>true</code>
+      1. <code><BaudRate5></code> change the value to <code>115200</code>
    1. Save the file and exit Nano.
 1. Create a service file to run the Internet Adapter in the background.
-   1. Type sudo nano /etc/systemd/system/nabu_internet_adapter.service and press Enter.
+   1. Type <code>sudo nano /etc/systemd/system/nabu_internet_adapter.service</code> and press Enter.
    1. Add the following lines:
       1. Type:
-[Unit]
-Description=NABU Internet Adapter
-After=network.target
-[Service]
-WorkingDirectory=/home/nabuia
-ExecStart=/home/nabuia/linux-arm/NABU-
-Internet-Adapter-84 -n
-Restart=always
-User=nabuia
-Environment=TERM=xterm
-StandardOutput=null
-StandardError=null
-SuccessExitStatus=143
-[Install]
+      <pre>[Unit]
+      Description=NABU Internet Adapter</pre>
+      After=network.target
+      [Service]
+      WorkingDirectory=/home/nabuia
+      ExecStart=/home/nabuia/linux-arm/NABU-
+      Internet-Adapter-84 -n
+      Restart=always
+      User=nabuia
+      Environment=TERM=xterm
+      StandardOutput=null
+      StandardError=null
+      SuccessExitStatus=143
+      [Install]
+</pre>
    1. Save the file and exit Nano.
 1. Enable the Internet Adapter service and start it.
    1. Type sudo systemctl daemon-reload and press Enter.
