@@ -8,7 +8,7 @@ These instructions create a self-starting, headless NABU RetroNET Internet Adapt
 
 # Hardware
 
-The hardware instructions document how to physically mount and connect a Raspberry Pi Zero 2 W to the NABU internally, using a TTL to USB adapter.
+The hardware instructions document how to physically mount and connect a Raspberry Pi Zero 2 W to the NABU internally.
 
 View the [[Hardware]] page.
 
