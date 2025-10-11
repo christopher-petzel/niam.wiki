@@ -23,7 +23,7 @@ Windows System for Linux (WSL) can be used however using that is outside the sco
 
 Short of using WSL, it is possible to temporarily boot your computer into Linux using a "live" Linux OS. Doing this is outside the scope of these instructions.
 
-This text editing method is very simple if you can access the partition of the SD card named “rootfs” using another computer. Once you mount the rootfs partition of the SD card, navigate to it using the terminal. The file must be copied and edited as root. If you know how to do this with a GUI, you can use that option however the instructions are written for use in a terminal.
+This text editing method is very simple if you can access the partition of the SD card named “rootfs” using another computer. Once you mount the rootfs partition of the SD card, navigate to it using the terminal. The file must be copied and edited as root. If you know how to do this with a GUI, you can use that option, however, the instructions are written for use in a terminal.
 
 These instructions are for an advanced user, so they won’t tell you to
 when to type and to press Enter.
