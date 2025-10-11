@@ -80,3 +80,108 @@ When everything is setup and running, expect the time to boot after powering on 
       1. Type <code>sudo apt update</code> and press Enter.
       1. Type <code>sudo apt -y dist-upgrade</code> and press Enter.
    1. Updates can take a long time and appear to stop. Don’t panic, just wait. Writing to SD card can be slow. Writing to a slow SD card can be brutally slow.
+22. Install an additional package which is required for the Internet
+Adapter.
+4/24/25, 21:04Blog – Petzel
+8 of 51
+https://web.archive.org/web/20241207125935/https://pe...
+• Type sudo apt install -y libc6-dev and press
+Enter.
+◦ This may already be installed, but attempt to install it to
+make sure.
+23. Download the latest RetroNET NABU Internet Adapter software
+and configure it for use.
+• Type wget https://cloud.nabu.ca/linux-arm.zip
+and press Enter.
+• Type unzip linux-arm.zip and press Enter.
+• Type chmod +x linux-arm/NABU-Internet-
+Adapter-84 and press Enter.
+• Type sudo usermod -a -G dialout nabuia and press
+Enter.
+• Type ln -s /usr/lib/arm-linux-gnueabihf/
+libdl.so.2 linux-arm/libdl.so and press Enter.
+24. Set the terminal to display color. This is necessary to see the
+Internet Adapter text user interface when using the Pi console.
+• Type echo 'export TERM=xterm-256color' >>
+.bashrc and press Enter.
+25. Reboot the Pi.
+• Type sudo reboot and press Enter.
+26. When prompted, log into the Pi.
+27. Start the Internet Adapter to create the configuration files, then
+exit it.
+4/24/25, 21:04Blog – Petzel
+9 of 51
+https://web.archive.org/web/20241207125935/https://pe...
+• Type ./linux-arm/NABU-Internet-Adapter-84 and
+press Enter to start the Internet Adapter.
+• [ Settings ] will be selected. Press Enter.
+• In the Settings screen, press Tab until [ Save ] is selected,
+then press Enter.
+• Back on the main screen, press Tab until [ Download All
+Things ] is selected then press Enter.
+◦ Download resources to local cache folder for offline
+usage? [ Yes (approx 400mb) ] will be selected. Press
+Enter.
+▪ A file named allYourBase.zip will download
+without a progress indicator. When the download is
+finished, the individual files will extract showing a
+progress indicator.
+▪ Don’t panic if it appears the extraction has stopped.
+Writing to the SD card is slow.
+▪ The extraction is finished when you see Extracting
+all things took {time for extraction}.
+• Press Tab until [ Exit ] is selected, then press Enter.
+28. Edit the Internet Adapater configuration file.
+• Type nano 'NABU Internet Adapter/config.xml'
+and press Enter.
+• Find the line <COM_Port /> and replace it with
+<COM_Port>/dev/ttyUSB0</COM_Port>
+• Find the following tags and edit the value between them to
+4/24/25, 21:04Blog – Petzel
+10 of 51
+https://web.archive.org/web/20241207125935/https://pe...
+the following values:
+◦ <AutoStartSerialServer> change the value to true
+◦ <BaudRate5> change the value to 115200
+• Save the file and exit Nano.
+29. Create a service file to run the Internet Adapter in the background.
+• Type sudo nano /etc/systemd/system/
+nabu_internet_adapter.service and press Enter.
+• Add the following lines:
+◦ Type:
+[Unit]
+Description=NABU Internet Adapter
+After=network.target
+[Service]
+WorkingDirectory=/home/nabuia
+ExecStart=/home/nabuia/linux-arm/NABU-
+Internet-Adapter-84 -n
+Restart=always
+User=nabuia
+Environment=TERM=xterm
+StandardOutput=null
+StandardError=null
+SuccessExitStatus=143
+[Install]
+WantedBy=multi-user.target
+4/24/25, 21:04Blog – Petzel
+11 of 51
+https://web.archive.org/web/20241207125935/https://pe...
+◦ Save the file and exit Nano.
+30. Enable the Internet Adapter service and start it.
+• Type sudo systemctl daemon-reload and press Enter.
+• Type sudo systemctl enable
+nabu_internet_adapter.service and press Enter.
+• Type sudo systemctl start
+nabu_internet_adapter.service and press Enter.
+31. Connect the RS4222 to USB converter to the NABU and Pi. This
+will require disconnecting the keyboard from USB. The Pi’s
+monitor may now be disconnected at any time.
+32. The NABU should now connect to the Internet Adapater,
+automatically running in the background.
+• It may be necessary to press the Reset button on the NABU if
+the NABU does not connect to the Pi after 30 seconds.
+• If pressing the Reset button on the NABU doesn’t help,
+power off and restart the Pi and the NABU. Sometimes the
+Internet Adapter service does not start as expected, even
+though the service is running.
