@@ -2,7 +2,7 @@ There are a few operating procedures that will increase the enjoyment of the NIA
 
 # Proper NABU and Pi Shutdown Procedure
 
-It is recommended to properly shutdown the RPi and to not simply cut power from it. Generally, powering it off without a proper shutdown won’t be a problem but there is a slight chance it can corrupt data on
+It is recommended to properly shutdown the Raspberry Pi (RPi) and to not simply cut power from it. Generally, powering it off without a proper shutdown won’t be a problem but there is a slight chance it can corrupt data on
 the SD card. This is the proper procedure for a safe shutdown of the RPi.
 1. SSH into the RPi.
 1. Type <code>sudo shutdown now</code> and press Enter.
