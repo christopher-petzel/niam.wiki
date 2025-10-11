@@ -38,7 +38,7 @@ Instead of running the IA as a service, run the IA directly in the terminal with
 
 1. Stop the Internet Adapter service. It may not be running but attempt to stop it in case it is running.
    1. Run <code>sudo systemctl stop nabu_internet_adapter.service</code> to stop the service.
-1. Run <code>./linux-arm/NABU-Internet-Adapter-84<code> to start the Internet Adapter in the terminal with a TUI.
+1. Run <code>./linux-arm/NABU-Internet-Adapter-84</code> to start the Internet Adapter in the terminal with a TUI.
 1. The IA is configured to start the serial interface automatically. Reset the NABU and it should connect to the IA.
 1. Stop the Internet Adapter by tabbing to <code>Exit</code> and pressing Enter.
 
