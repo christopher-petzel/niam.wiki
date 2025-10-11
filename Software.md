@@ -89,6 +89,7 @@ Pressing the RESET button the NABU will restart the Internet Adapter but will no
 
 # NABU RetroNet Internet Adapter Installation and Configuration
 
+1. Log into the RPi.
 1. Install an additional package which is required for the Internet Adapter.
    1. Type <code>sudo apt install -y libc6-dev</code> and press Enter.
       1. This may already be installed, but attempt to install it to make sure.
