@@ -17,3 +17,15 @@ View the [[Hardware]] instructions.
 The software instructions document how to install Raspberry Pi OS, the RetroNET Internet Adapter application and configure the software.
 
 View the [[Software]] instructions.
+
+# Operation
+
+There are some additional procedures for operating the NIAM.
+
+View the [[Operation]] information.
+
+# Troubleshooting
+
+Some basic troubleshooting procedures have been identified.
+
+[[Troubleshooting]] 
