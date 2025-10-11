@@ -1,8 +1,8 @@
-Additional troubleshooting ideas will be added here as they are identified. All commands listed are to be run on the RPi by connecting to it via SSH.
+Additional troubleshooting ideas will be added here as they are identified. All commands listed are to be run on the Raspberry Pi (RPi) by connecting to it via SSH.
 
 # Work Backwards
 
-If you get to the end of the build and find the NABU can’t connect to the Internet Adapter, work backwards through the build instructions to troubleshoot the issue.
+If you get to the end of the build and find the NABU can’t connect to the Internet Adapter (IA), work backwards through the build instructions to troubleshoot the issue.
 
 If you find where you’ve made a mistake, correct the mistake by re-working that section of the instructions. Re-work forward through the instructions from that point to finish the configuration.
 
