@@ -46,7 +46,7 @@ Pressing the RESET button the NABU will restart the Internet Adapter but will no
 1. Begin the OS configuration by typing <code>sudo raspi-config</code >and press Enter. You will now see the Raspberry Pi Software Configuration Tool menu.
 1. Select option <code>1 System Options</code> and press Enter.
    1. In the next menu, select option <code>S1 Wireless LAN</code> and press Enter.
-   1. Select the country in which the RPi is to be used from <code>Select your country from the list</code> then press Enter.
+   1. <code>Select the country in which the RPi is to be used</code>: Select your country from the list then press Enter.
    1. You will see <code>Wireless LAN country set to [your country two letter code]</code>. Press Enter.
    1. <code>Please enter SSID</code>: Enter the SSID of your Wifi network and press Enter.
    1. <code>Please enter passphrase, leave it empty if none</code>: Enter your Wifi network passphrase and press Enter.
