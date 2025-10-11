@@ -39,12 +39,12 @@ when to type and to press Enter.
 1. Create a UUID and copy it to the clipboard or otherwise make a note of it.
    1. <code>cat /proc/sys/kernel/random/uuid</code>
 1. Edit the copied <code>.nmconnection</code> file using Nano or a text editor of your choice.
-   1. <code>sudo nano {new Wifi name}.nmconnection</code>
+   1. <code>sudo nano [new Wifi name].nmconnection</code>
 1. Edit the following lines, replacing what is currently in the copied file:
    1. <code>id=[Any name to identify the connection. It can include spaces. Using the SSID here is a good idea.]</code>
    1. <code>uuid=[The just created UUID]</code>
    1. <code>ssid=[SSID for the new Wifi connection]</code>
-   1. <code>auth-alg={This probably won't need to change, but if you have problems connecting, make sure the new Wifi uses this authentication algorithm.]</code>
+   1. <code>auth-alg=[This probably won't need to change, but if you have problems connecting, make sure the new Wifi uses this authentication algorithm.]</code>
    1. <code>key-mgmt=[This probably won't need to change, but if you have problems connecting, make sure the new Wifi uses this method of key management.]<code>
    1. <code>psk=[password for new SSID, in plain text]</code>
 1. Save the <code>.nmconnection</code> file and exit Nano.
