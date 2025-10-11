@@ -1,4 +1,4 @@
-There are a few operation procedures that will increase the enjoyment of the NIAM.
+There are a few operating procedures that will increase the enjoyment of the NIAM.
 
 # Proper NABU and Pi Shutdown Procedure
 
