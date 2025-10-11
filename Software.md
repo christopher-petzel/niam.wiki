@@ -122,25 +122,26 @@ When everything is setup and running, expect the time to boot after powering on 
       [Unit]
       Description=NABU Internet Adapter
       After=network.target
+      
       [Service]
       WorkingDirectory=/home/nabuia
-      ExecStart=/home/nabuia/linux-arm/NABU-
-      Internet-Adapter-84 -n
+      ExecStart=/home/nabuia/linux-arm/NABU-Internet-Adapter-84 -n
       Restart=always
       User=nabuia
       Environment=TERM=xterm
       StandardOutput=null
       StandardError=null
       SuccessExitStatus=143
+      
       [Install]
+      WantedBy=multi-user.target
       </pre>
    1. Save the file and exit Nano.
 1. Enable the Internet Adapter service and start it.
-   1. Type sudo systemctl daemon-reload and press Enter.
-   1. Type sudo systemctl enable nabu_internet_adapter.service and press Enter.
-   1. Type sudo systemctl start nabu_internet_adapter.service and press Enter.
-1. Connect the RS4222 to USB converter to the NABU and Pi. This will require disconnecting the keyboard from USB. The Pi’s monitor may now be disconnected at any time.
+   1. Type <code>sudo systemctl daemon-reload</code> and press Enter.
+   1. Type <code>sudo systemctl enable nabu_internet_adapter.service</code> and press Enter.
+   1. Type <code>sudo systemctl start nabu_internet_adapter.service</code> and press Enter.
+1. Connect the RS4222 to USB converter to the RPi. This will require disconnecting the keyboard from USB. The Pi’s monitor may now be disconnected at any time.
 1. The NABU should now connect to the Internet Adapater, automatically running in the background.
-   1. It may be necessary to press the Reset button on the NABU if
-the NABU does not connect to the Pi after 30 seconds.
-   1. If pressing the Reset button on the NABU doesn’t help, power off and restart the Pi and the NABU. Sometimes the Internet Adapter service does not start as expected, even though the service is running.
+   1. It may be necessary to press the Reset button on the NABU if the NABU does not connect to the Pi after 30 seconds.
+   1. If pressing the Reset button on the NABU doesn’t help, power off and restart the RPi and the NABU. Sometimes the Internet Adapter service does not start as expected, even though the service is running.
