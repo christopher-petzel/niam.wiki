@@ -118,8 +118,9 @@ When everything is setup and running, expect the time to boot after powering on 
    1. Type <code>sudo nano /etc/systemd/system/nabu_internet_adapter.service</code> and press Enter.
    1. Add the following lines:
       1. Type:
-      <pre>[Unit]
-      Description=NABU Internet Adapter</pre>
+      <pre>
+      [Unit]
+      Description=NABU Internet Adapter
       After=network.target
       [Service]
       WorkingDirectory=/home/nabuia
@@ -132,7 +133,7 @@ When everything is setup and running, expect the time to boot after powering on 
       StandardError=null
       SuccessExitStatus=143
       [Install]
-</pre>
+      </pre>
    1. Save the file and exit Nano.
 1. Enable the Internet Adapter service and start it.
    1. Type sudo systemctl daemon-reload and press Enter.
