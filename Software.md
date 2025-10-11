@@ -31,6 +31,8 @@ A USB hub is not required or recommended. The instructions are written so that t
 
 When everything is setup and running, expect the time to boot after powering on to be about 35 seconds. When the RPi and NABU are given power at the same time, expect to see an <code>ADAPTER FAILURE</code> message on the NABU during the initial boot process. Once <code>PLEASE WAIT</code> is displayed on the NABU, the NABU has connected to the Internet Adapter on the RPi and will begin loading the RetroNET menu.
 
+Pressing the RESET button the NABU will restart the Internet Adapter but will not power cycle the RPi. This will result in the NABU connecting to the Internet Adapter quickly after reset.
+
 # Raspberry Pi OS Installation and Configuration
 
 1. Use the utility of your choice to burn the <a href="https://downloads.raspberrypi.com/raspios_oldstable_lite_armhf/images/raspios_oldstable_lite_armhf-2025-10-02/2025-10-01-raspios-bookworm-armhf-lite.img.xz" target="_blank"> Raspberry Pi OS image</a> to an 8 GB or larger micro SD card.
