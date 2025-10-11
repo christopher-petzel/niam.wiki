@@ -15,7 +15,7 @@ The NABU can be powered off at any time unless it is providing power to the RPi.
 
 # Add An Additional Wifi Connection
 
-When moving the NABU to a new location, it is handy to add that location’s Wifi to the RPi for use by the Internet Adapter. Since the primary instructions include downloading “all things,” it’s not necessary to connect the RPi and Internet Adapter to Wifi all the time, but will be necessary to use Internet dependent applications like chat.
+When moving the NABU to a new location, it is handy to add that location’s Wifi to the RPi for use by the Internet Adapter. Since the primary instructions include downloading “all things,” it’s not necessary to connect the RPi and Internet Adapter to Wifi all the time, but it will be necessary to use Internet-dependent applications like chat.
 
 This method allows adding a Wifi configuration to the the RPi without connecting a monitor and keyboard. This is done by editing the necessary files directly on the SD card with another computer, however, the other computer must be a Linux system so that it can edit the ext4 filesystem on the RPi's SD card. 
 
