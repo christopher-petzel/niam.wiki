@@ -22,7 +22,7 @@ It is not required to connect to the RPi via SSH for the basic setup. However, u
 
 These instructions are written to configure Raspberry Pi OS using the raspi-config tool. The Raspberry Pi Imager software’s Advanced Settings allow pre-configuration of some items however the Imager creates an encrypted Wifi password, which is not compatible with some Wifi access points. If using the Imager to write the Raspberry Pi OS image to SD card, do not attempt to pre-configure the OS. Follow these instructions instead.
 
-These instructions are based on Raspberry Pi OS Lite (32-bit) Debian Bookworm, release date 2025-10-01 and NABU RetroNet’s Internet Adapter release 2025.02.07.00. Some things may change in future releases and may not be reflected in these instructions.
+These instructions are based on Raspberry Pi OS Lite (32-bit) Debian Trixie, release date 2025-10-01 and NABU RetroNet’s Internet Adapter release 2025.02.07.00. Some things may change in future releases and may not be reflected in these instructions.
 
 These instructions assume that all RPi commands are executed from the <code>nabuia</code> user’s home directory. This is where the user lands upon login, so as long as the working directory is not changed, there is no need to consider any additional path information in these instructions.
 
