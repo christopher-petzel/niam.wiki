@@ -109,7 +109,7 @@ When everything is setup and running, expect the time to boot after powering on 
    1. Press Tab until <code>Exit</code> is selected, then press Enter.
 1. Edit the Internet Adapter configuration file.
    1. Type <code>nano 'NABU Internet Adapter/config.xml'</code> and press Enter.
-   1. Find the line <COM_Port /> and replace it with <COM_Port>/dev/ttyUSB0</COM_Port>
+   1. Find the line <code><COM_Port /></code> and replace it with <code><COM_Port>/dev/ttyUSB0</COM_Port></code>
    1. Find the following tags and edit the value between them to the following values:
       1. <AutoStartSerialServer> change the value to true
       1. <BaudRate5> change the value to 115200
