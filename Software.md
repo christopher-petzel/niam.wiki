@@ -9,7 +9,7 @@ These instructions are confirmed to work with specific versions of the Raspberry
 # Knowledge Prerequisites
 
 * A basic understanding of installing and using a Raspberry Pi is required. 
-* Know how to use the text editor Nano. The instructions assume you are using Nano, but any Linux text editor can be used.
+* Know how to use the text editor Nano or another text editor available in Raspberry Pi OS. The instructions assume you are using Nano, but any Linux text editor can be used.
 * Choose a password to be used with the username nabuia.
 * Know the exact spelling of the Wifi which the RPi will connect to. The SSID will be typed and not selected from a list.
 * Know the password for the Wifi which the RPi will connect to.
