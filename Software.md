@@ -62,7 +62,7 @@ Pressing the RESET button the NABU will restart the Internet Adapter but will no
 1. Back at the main menu, select option <code>5 Localization Options</code> and press Enter.
 1. In the next menu, select option <code>L2 Timezone</code> and press Enter.
    1. <code>Geographic area</code>: Select your primary geographic area and press Enter.
-      1.For US, select <code>US</code> and not <code>Americas</code>.
+      1. For US, select <code>US</code> and not <code>Americas</code>.
    1. <code>Time zone</code>: Select your timezone and press Enter.
 1. Back at the main menu, press Tab until is <code>Finish</code> is selected, then press Enter.
 1. <code>Would you like to reboot now?</code> Press Enter to reboot.
