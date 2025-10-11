@@ -116,8 +116,8 @@ Pressing the RESET button the NABU will restart the Internet Adapter but will no
    1. Type <code>nano 'NABU Internet Adapter/config.xml'</code> and press Enter.
    1. Find the line <code><COM_Port /></code> and replace it with <code><COM_Port>/dev/ttyUSB0</COM_Port></code>
    1. Find the following tags and edit the value between them to the following values:
-      1. <code><AutoStartSerialServer></code> change the value to <code>true</code>
-      1. <code><BaudRate5></code> change the value to <code>115200</code>
+      1. <code>AutoStartSerialServer</code> and change the value to <code>true</code>
+      1. <code>BaudRate5</code> and change the value to <code>115200</code>
    1. Save the file and exit Nano.
 1. Create a service file to run the Internet Adapter in the background.
    1. Type <code>sudo nano /etc/systemd/system/nabu_internet_adapter.service</code> and press Enter.
