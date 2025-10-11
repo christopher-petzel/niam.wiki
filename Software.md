@@ -76,9 +76,12 @@ Pressing the RESET button the NABU will restart the Internet Adapter but will no
    1. If you have never had problems updating a Pi:
       1. Type <code>sudo apt update</code> and press Enter.
       1. Type <code>sudo apt -y dist-upgrade</code> and press Enter.
-   1. Alternatively, if you have previously had problems with the hostname <code>archive.raspberrypi.com</code> resolving to an IPv6 address when you do not use IPv6, or have had update problems when updating a clean RPi build and don’t know why:
-      1. Type <code>sudo apt -o Acquire::ForceIPv4=true update</code> and press Enter.
-      1. Type <code>sudo apt -o Acquire::ForceIPv4=true -y dist-upgrade</code> and press Enter.
+   1. Alternatively, if you have previously had problems with the hostname <code>archive.raspberrypi.com</code> resolving to an IPv6 address when you do not use IPv6, or have had update problems when updating a clean RPi build and don’t know why, then disable IPv6 then update:
+      1. Type <code>sudo nano /boot/firmware/cmdline.txt</code> and press Enter.
+      1. To the end of the first line in the file, add a space then <code>ipv6.disable=1</code>
+      1. Save the file and exit Nano.
+      1. Reboot the RPi.
+      1. Log back into the RPi.
       1. Type <code>sudo apt update</code> and press Enter.
       1. Type <code>sudo apt -y dist-upgrade</code> and press Enter.
    1. Updates can take a long time and appear to stop. Don’t panic, just wait. Writing to SD card can be slow. Writing to a slow SD card can be brutally slow.
