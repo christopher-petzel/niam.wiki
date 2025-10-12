@@ -72,7 +72,7 @@ Pressing the RESET button the NABU will restart the Internet Adapter but will no
    1. The IP is the address between <code>inet</code> and <code>/</code>
 1. From this point forward, it is possible to finish the configuration by using SSH to connect to the RPi, but it is not necessary. How to connect to the RPi via SSH is beyond the scope of this document.
 1. Apply all updates using these two commands:
-   1. If you have never had problems updating a Pi:
+   1. If you have never had problems updating an RPi:
       1. Type <code>sudo apt update</code> and press Enter.
       1. Type <code>sudo apt -y dist-upgrade</code> and press Enter.
    1. Alternatively, if you have previously had problems with the hostname <code>archive.raspberrypi.com</code> resolving to an IPv6 address when you do not use IPv6, or have had update problems when updating a clean RPi build and don’t know why, then disable IPv6 then update:
