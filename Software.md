@@ -80,6 +80,7 @@ Pressing the RESET button the NABU will restart the Internet Adapter but will no
       1. To the end of the first line in the file, add a space then <code>ipv6.disable=1</code>
       1. Save the file and exit Nano.
       1. Reboot the RPi.
+         1. Type <code>sudo reboot</code> and press Enter.
       1. Log back into the RPi.
       1. Type <code>sudo apt update</code> and press Enter.
       1. Type <code>sudo apt -y dist-upgrade</code> and press Enter.
