@@ -12,7 +12,7 @@ Links are provided for reference. Feel free to purchase from wherever you see fi
 
 | Item | Quantity | Notes/URLs
 |---|---|---|
-|Raspberry Pi Zero 2 W|1|Zero 2 W is required because the Internet Adapter because the RetroNET Internet Adapter requires ARM CPU version 8 or higher.|
+|Raspberry Pi Zero 2 W|1|A Zero 2 W is required because the RetroNET Internet Adapter requires ARM CPU version 8 or higher.|
 |Micro SD card|1|8 GB minimum. An SD card which does not pass the RPi SD card test will work fine, but boot will take longer.|
 |TTL to USB adapter daughterboard|1|https://www.pcbway.com/project/shareproject/NABU_native_USB_to_serial_adapter_4c1e523b.html
 |TTL to USB converter|1|https://www.banggood.com/Geekcreit-FT232RL-FTDI-USB-To-TTL-Serial-Converter-Adapter-Module-Geekcreit-for-Arduinno-products-that-work-with-official-Arduinno-boards-p-1986031.html|
