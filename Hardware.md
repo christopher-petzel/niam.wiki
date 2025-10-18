@@ -20,7 +20,7 @@ Links are provided for reference. Feel free to purchase from wherever you see fi
 |40 pin DIP 2.54mm pitch IC socket|1|A low cost socket is OK if not intending on re-seating the TR1863 IC multiple times.|
 |Gold plated 2.54mm male 40 pin single row straight round pin header strip|2|Use quality machined pin headers for this part. https://www.ebay.com/itm/171830872054|
 |9 pin 2.54mm male pin header|2|Make the 9 pin headers from a larger unit. https://www.ebay.com/itm/192706747569|
-|8"-10" length of twisted pair 28 gauge solid wire|1 pair|Obtain from a solid conductor Ethernet cable. Do not use a longer run than 10"."
+|8"-10" length of twisted pair 28 gauge solid wire|1 pair|Obtain from a solid conductor Ethernet cable. Do not use a longer run than 10".
 |10"-12" Micro USB male to Mini USB male data cable|1|https://www.ebay.com/itm/125789732124|
 |Tiny tiny screws|2|Used to secure the RPi to the 3D printed internal mount. Screws should be self-tapping.
 
