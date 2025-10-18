@@ -27,7 +27,20 @@ Links are provided for reference. Feel free to purchase from wherever you see fi
 
 # Assembly
 
+The daughterboard and internal mount are two separate assemblies.
+
 ## Daughterboard
+
+Build the daughterboard from the following items in the BOM:
+
+* TTL to USB adapter daughterboard
+* TTL to USB converter
+* 40 pin DIP 2.54mm pitch IC socket
+* (2) Gold plated 2.54mm male 40 pin single row straight round pin header strips
+* (2) 9 pin 2.54mm male pin headers
+
+
+
 
 ## Internal Mount
 
