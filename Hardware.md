@@ -39,8 +39,10 @@ Build the daughterboard from the following items in the BOM:
 * (2) Gold plated 2.54mm male 40 pin single row straight round pin header strips
 * (2) 9 pin 2.54mm male pin headers
 
-
-
+In these instructions, the top and bottom of the daughterboard are defined as:
+| Top of daughterboard | Bottom of daughterboard |
+|---|---|
+|<img src="https://github.com/christopher-petzel/niam/blob/main/images/d_top.jpg" width="400">|<img src="https://github.com/christopher-petzel/niam/blob/main/images/d_bottom.jpg" width="400">|
 
 ## Internal Mount
 
