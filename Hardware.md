@@ -46,7 +46,7 @@ In these instructions, the top and bottom of the daughterboard are defined as:
 |---|---|
 |<img src="https://github.com/christopher-petzel/niam/blob/main/images/d_top.jpg" width="400">|<img src="https://github.com/christopher-petzel/niam/blob/main/images/d_bottom.jpg" width="400">|
 
-Mount each item in the following order:
+Assemble each item in the following order:
 1. Mount the 2 gold plated 40 row pin headers to the bottom on the daughterboard. Use the 40 pin socket or a breadboard to align the pins at a perfect 90 degree angle from the PCB then solder them in place.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/g40p.jpg" width="400">
 1. Trim the 20 pin headers on the inside of the top side of the PCB. This is needed so the IC socket will mount correctly. The row to trim is circled in red in the image below.
@@ -66,5 +66,20 @@ Mount each item in the following order:
 There is a position for a clock crystal on the PCB. This build does not use a clock crystal but adjusts the baud rate in the Internet Adapter instead.
 
 ## Internal Mount
+
+Build the internal RPi mount from the following items in the BOM:
+
+* Raspberry Pi Zero 2 W
+* Micro SD card
+* RPi Zero 2 W expansion port internal mount
+* 8"-10" length of twisted pair 28 gauge solid wire
+* Tiny tiny screws
+
+Assemble each item in the following order:
+1. Solder the two 8"-10" lengths of twisted pair 28 gauge solid wire so that the wires protrude from the top of the RPi. If a twisted pair of wires from an Ethernet cable are used, then one wire will be a solid color and the other wire will be striped with that same solid color and white. Use the solid color wire for the +5 volt (+5v) connection and use the striped color wire for the ground (GND) connection.
+   1. Both +5v and GND have multiple pin pads which can be used. +5v can be connected to pin pad 2 or pin pad 4. There are many GND pads but for simplicity, connect GND to pin pad 6 or 14. The images below show the location, orientation and pin numbers of the pin pads.
+      1. <img src="https://www.etechnophiles.com/wp-content/uploads/2021/11/Raspberry-Pi-Zero-2W-GPIO-Pinout.jpg" width="596">
+      1. <img src="https://www.etechnophiles.com/wp-content/uploads/2023/05/GPIO-Pinout-Diagram.jpg" width="574">
+
 
 # Installation
