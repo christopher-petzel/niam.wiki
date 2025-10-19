@@ -6,6 +6,10 @@ The NIAM is the NABU RetroNET Internet Adapter (IA) software running as a servic
 
 These instructions create a self-starting, headless NABU RetroNET Internet Adapter that does not require Internet access (once configured) to play games and use non-Internet dependent applications.
 
+## Errors in Documentation
+
+If you find an error or other problem with the documentation, please open an Issue in this project. It will be helpful if you describe where in the documentation you found the issue and what you learned about solving it.
+
 # Hardware
 
 The hardware instructions document how to physically mount and connect a Raspberry Pi Zero 2 W and daughterboard to the NABU, internally.
