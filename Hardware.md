@@ -82,8 +82,11 @@ Assemble each item in the following order:
    1. Both +5v and GND have multiple pin pads which can be used. +5v can be connected to pin pad 2 or pin pad 4. There are many GND pads but for simplicity, connect GND to pin pad 6 or 14. The images below show the location, orientation and pin numbers of the pin pads.
       1. <img src="https://www.etechnophiles.com/wp-content/uploads/2021/11/Raspberry-Pi-Zero-2W-GPIO-Pinout.jpg" width="596">
       1. <img src="https://www.etechnophiles.com/wp-content/uploads/2023/05/GPIO-Pinout-Diagram.jpg" width="574">
-2. Trim any extra wire from the bottom on the pin pads so that the RPi will fit into the mount.
-3. Place the RPi on the RPi Zero 2 W expansion port internal mount. There is a slot on the internal side of the external wall of the mount in which the RPi will fit.
+1. Trim any extra wire from the bottom of the pin pads so that the RPi will fit into the mount.
+1. Place the RPi on the RPi Zero 2 W expansion port internal mount. There is a slot on the internal side of the external wall of the mount in which the RPi will fit.
+   1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/slot.jpg" width="400">
+1. Align the other end of the RPi over the screw indention on the 3d printed mount and use the 2 tiny tiny screws to affix the RPi to the mount.
+   1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/tinytiny.jpg" width="400">
 
 
 # Installation
