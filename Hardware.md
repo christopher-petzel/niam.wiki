@@ -1,6 +1,6 @@
 # Overview
 
-These instructions are for physically installing and connecting a Raspberry Pi (RPi) Zero 2 W to a NABU computer by using a custom daughterboard. The daughterboard is placed between the NABU motherboard and the TR1863 UART IC. This taps into the NABU TTL data signals that would be converted to RS422 and instead converts the signals to USB.
+These instructions are for physically installing and connecting a Raspberry Pi (RPi) Zero 2 W to a NABU computer by using a custom daughterboard. The daughterboard is placed between the NABU motherboard and the TR1863 UART IC. This taps into the NABU TTL data signals that would otherwise be converted to RS422, and instead converts the signals to USB.
 
 <img src="https://github.com/christopher-petzel/niam/blob/main/images/final.jpg">
 
