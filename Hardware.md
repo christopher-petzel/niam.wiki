@@ -103,7 +103,7 @@ There are 3 main operations for installation.
 
 ## Daughterboard
 
-1. Carefully remove the TR1863 UART IC from its socket. Pay attention to the location of the orientation mark on the IC, we will need that information later. Because of the nearby location of other components, it may not be possible to remove the IC with a chip pulling tool. However it is removed, be careful to not bend any pins or damage the socket.
+1. Carefully remove the TR1863 UART IC from its socket. Pay attention to the location of the orientation mark on the IC, you will need to know that orientation later. Because of the nearby location of other components, it may not be possible to remove the IC with a chip pulling tool. However it is removed, be careful to not bend any pins or damage the socket.
 1. Carefully mount the finished daughterboard into the UART socket. Pay particular attention to the pin angles on the daughterboard as they will only align as perfectly as they were soldered into place. The daughterboard will mount in the orientation shown in this image (the TR1863 UART IC is shown in this image but won't be installed on your daughterboard yet).
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/orientation.jpg" width="600">
 1. Carefully mount the TR1863 UART IC onto the daughterboard as shown in the above image. Pay particular attention to the orientation mark on the IC when you install it. It will be in the same location as the above image.
