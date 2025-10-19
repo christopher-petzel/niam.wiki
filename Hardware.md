@@ -115,7 +115,7 @@ There are 3 main operations for installation.
 1. Remove the metal plate and screws from the expansion bay. Keep the screws nearby, they will be used in the next step.
 1. Using the screws, affix the internal mount to the inside of the NABU, keeping the entire unit inside the case.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/internal.jpg" width="600">
-1. Solder the 2 8"-10" lengths of twisted pair 28 gauge solid wire that are connected to the RPi, to the +5v and GND rails on the NABU motherboard. There are vias on the motherboard where these wires can be soldered from the top of the PCB, without needing to remove the motherboard. The solid wire will connect to the +5v rail, which is the narrower trace on the PCB and the striped wire will connect to the GND rail, which is the wider trace on the PCB, as seen in the image below.
+1. Solder the 2 8"-10" lengths of twisted pair 28 gauge solid wire that are connected to the RPi, to the +5v and GND rails on the NABU motherboard. There are vias on the motherboard where these wires can be soldered from the top of the PCB, without needing to remove the motherboard. The solid color wire will connect to the +5v rail, which is the narrower trace on the PCB and the striped color wire will connect to the GND rail, which is the wider trace on the PCB, as seen in the image below.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/rails.jpg" width="600">
 
 ## Connection
