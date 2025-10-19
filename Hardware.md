@@ -39,7 +39,7 @@ Links are provided for reference. Feel free to purchase from wherever you see fi
 The daughterboard and internal mount are two separate assemblies.
 
 ## Daughterboard
-. The RPi is
+
 Build the daughterboard from the following items in the BOM:
 
 * TTL to USB adapter daughterboard
