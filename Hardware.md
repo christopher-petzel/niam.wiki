@@ -4,7 +4,7 @@ These instructions are for physically installing and connecting a Raspberry Pi (
 
 <img src="https://github.com/christopher-petzel/niam/blob/main/images/final.jpg">
 
-The project is based on two items designed by others. The daughterboard is designed by Kris Sekula of [My Geeky Hobby](https://mygeekyhobby.com/). The PCB can be purchased from PCWWay. The mount to attach the RPi to the expansion port of the NABU is designed by Will Bright and the 3D print STL file is available for free at Thingiverse. The links for both are in the BOM.
+The project is based on two items designed by others. The daughterboard is designed by Kris Sekula of [My Geeky Hobby](https://mygeekyhobby.com/). The PCB can be purchased from PCWWay. The mount to attach the RPi to the expansion port of the NABU is designed by Will Bright and his 3D print STL file is available for free at Thingiverse. The links for both are in the BOM.
 
 This build method allows for a completely self-contained NABU and RetroNET Internet Adapter.
 
