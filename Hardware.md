@@ -99,7 +99,7 @@ The internal mount build is finished.
 
 # Installation
 
-There are 3 main operations in installation.
+There are 3 main operations for installation.
 
 ## Daughterboard
 
