@@ -54,7 +54,7 @@ In these instructions, the top and bottom of the daughterboard are defined as:
 |<img src="https://github.com/christopher-petzel/niam/blob/main/images/d_top.jpg" width="400">|<img src="https://github.com/christopher-petzel/niam/blob/main/images/d_bottom.jpg" width="400">|
 
 Assemble each item in the following order:
-1. Mount the 2 gold plated 40 row pin headers to the bottom of the daughterboard. Use the 40 pin socket or a breadboard to align the pins at a perfect 90 degree angle from the PCB then solder them in place.
+1. Mount the 2 gold plated 40 row pin headers to the bottom of the daughterboard. Use the 40 pin socket or a breadboard to align the pins at a perfect 90 degree angle from the PCB, then solder them in place.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/g40p.jpg" width="400">
 1. Trim the 20 pin headers on the inside of the top side of the PCB. This is needed so the IC socket will mount correctly. The row to trim is circled in red in the image below.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/trim.jpg" width="400">
