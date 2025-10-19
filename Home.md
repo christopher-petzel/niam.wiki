@@ -18,7 +18,7 @@ View the [[Hardware]] page.
 
 # Software
 
-The software instructions document how to install Raspberry Pi OS, the RetroNET Internet Adapter application and configure the software.
+The software instructions document how to install Raspberry Pi OS, the RetroNET Internet Adapter application and configure both the OS and the software.
 
 View the [[Software]] page.
 
