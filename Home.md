@@ -18,7 +18,7 @@ The software instructions document how to install Raspberry Pi OS, the RetroNET 
 
 View the [[Software]] page.
 
-It is possible to use an RPi without the daughterboard when using a standard RS422 to USB adapter, connected to the NABU serial port. These software instructions will still apply for that hardware configuration.
+It is possible to use an RPi without the daughterboard, when using a standard RS422 to USB adapter connected to the NABU serial port. These software instructions will still apply for that hardware configuration.
 
 # Operation
 
