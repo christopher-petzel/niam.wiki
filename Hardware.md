@@ -110,5 +110,20 @@ There are 3 main operations in installation.
 1. Remove the metal plate and screws from the expansion bay. Keep the screws nearby, they will be used in the next step.
 1. Using the screws, affix the internal mount to the inside of the NABU, keeping the entire unit inside the case.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/internal.jpg" width="600">
+1. Solder the 2 8"-10" lengths of twisted pair 28 gauge solid wire that are connected to the RPi, to the +5v and GND rails on the NABU motherboard. There are vias on the motherboard where these wires can be soldered from the top of the PCB, without needing to remove the motherboard. The solid wire will connect to the +5v rail, which is the narrower trace on the PCB and the striped wire will connect to the GND rail, which is the wider trace on the PCB, as seen in the image below.
+   1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/rails.jpg" width="600">
 
 ## Connection
+
+1. Using the 10"-12" Micro USB male to Mini USB male data cable, connect the TTL to USB adapter to the RPi USB port.
+2. Insert the Micro SD card into the RPi through the port in the internal mount.
+
+# Review
+
+Review all work before applying power to the NABU.
+
+When the NABU is powered or powered off, the RPi will also be powered or powered off.
+
+# Completion
+
+The hardware build for the NIAM project is complete. Install the OS and RetroNET Internet Adapter software using the [[Software]] instructions.
