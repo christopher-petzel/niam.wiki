@@ -13,7 +13,7 @@ Right click on any image and select "Open Image in New Tab" to see the high reso
 # Knowledge Prerequisites
 
 * Intermediate soldering skills are necessary to build the daughterboard. This is because of the large number of close pin headers which need to be soldered.
-* Basic electronic repair skills will be helpful. For example, you should know that when working on electronics that the power should be turned off, if not disconnected completely.
+* Basic electronic repair skills will be helpful. For example, you should know that when working on electronics, the power should be turned off, if not disconnected completely.
 
 # Bill of Materials
 
