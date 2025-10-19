@@ -92,7 +92,7 @@ Assemble each item in the following order:
 1. Trim any extra wire from the bottom of the pin pads so that the RPi will fit into the mount.
 1. Place the RPi on the RPi Zero 2 W expansion port internal mount. There is a slot on the internal side of the external wall of the mount in which the RPi will fit.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/slot.jpg" width="400">
-1. Align the other end of the RPi over the screw indention on the 3d printed mount and use the 2 tiny tiny screws to affix the RPi to the mount.
+1. Align the other end of the RPi over the screw indention on the 3D printed mount and use the 2 tiny tiny screws to affix the RPi to the mount.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/tinytiny.jpg" width="400">
 
 The internal mount build is finished.
