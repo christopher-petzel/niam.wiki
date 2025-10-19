@@ -70,7 +70,7 @@ Assemble each item in the following order:
 1. Confirm that the jumper on the TTL to USB converter is set on 5V.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/5v.jpg" width="400">
 
-There is a position for a clock crystal on the PCB. This build does not use a clock crystal but adjusts the baud rate in the Internet Adapter instead.
+There is a position for a clock crystal on the PCB. This build does not use a clock crystal because the baud rate is set for not using a clock crystal in the Internet Adapter configuration instructions.
 
 The daughterboard build is finished.
 
