@@ -121,7 +121,7 @@ There are 3 main operations for installation.
 ## Connection
 
 1. Using the 10"-12" Micro USB male to Mini USB male data cable, connect the TTL to USB adapter to the RPi USB port.
-2. Insert the Micro SD card into the RPi through the port in the internal mount.
+2. Insert the Micro SD card into the RPi through the slot in the internal mount.
 
 # Review
 
