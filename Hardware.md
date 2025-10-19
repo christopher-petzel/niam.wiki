@@ -6,6 +6,8 @@ The project is based on two items designed by others. The daughterboard is desig
 
 This build method allows for a completely self-contained NABU and RetroNET Internet Adapter.
 
+Right click on any image and select "Open Image in New Tab" to see the high resolution full size image.
+
 # Bill of Materials
 
 Links are provided for reference. Feel free to purchase from wherever you see fit. 
@@ -45,11 +47,19 @@ In these instructions, the top and bottom of the daughterboard are defined as:
 |<img src="https://github.com/christopher-petzel/niam/blob/main/images/d_top.jpg" width="400">|<img src="https://github.com/christopher-petzel/niam/blob/main/images/d_bottom.jpg" width="400">|
 
 Mount each item in the following order:
-1. Solder the 2 gold plated 40 row pin headers to the bottom on the daughterboard. Use 40 pin socket or a breadboard to align the pins at a perfect 90 degree angle from the PCB.
-   1. <a href="https://github.com/christopher-petzel/niam/blob/main/images/g40p.jpg" target="_blank"><img src="https://github.com/christopher-petzel/niam/blob/main/images/g40p.jpg" width="400"></a>
+1. Mount the 2 gold plated 40 row pin headers to the bottom on the daughterboard. Use 40 pin socket or a breadboard to align the pins at a perfect 90 degree angle from the PCB then solder them in place.
+   1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/g40p.jpg" width="400">
 1. Trim the 20 pin headers on the inside of the top side of the PCB. This is needed so the IC socket will mount correctly. The row to trim is circled in red in the image below.
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/trim.jpg" width="400">
-
+1. Dry fit the 40 pin DIP IC socket to the top of the PCB. Use paper or some other thin object to align the socket parallel with the PCB before soldering. The socket will not sit flat on the outer side of the PCB because of the inside row of pin headers that were previously trimmed. There will be a gap between the PCB and this side of the socket, as seen circled in red in the image below.
+   1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/gap.jpg" width="400">
+1. Solder the IC socket in place once it is aligned and secured.
+1. Mount the (2) 9 pin header rows to the top of the PCB. Use the TTL to USB converter to align the pins at a perfect 90 degree angle from the PCB.
+1. Solder the (2) 9 pin header rows in place. Trim the excess pin length from the soldered side of the headers.
+   1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/9pin.jpg" width="400">
+1. Mount the TTL to USB converter on the top of the PCB, to the (2) rows of 9 pin headers. Orient the TTL to USB converter so that the USB connector is flush with the edge of the PCB, as shown on the PCB silkscreen and in the image below.
+   1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/ttlusbor.jpg" width="400">
+1. Solder the TTL to USB converter in place. Trim the excess pin length from the pin headers.
 
 ## Internal Mount
 
