@@ -61,6 +61,7 @@ Mount each item in the following order:
    1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/ttlusbor.jpg" width="400">
 1. Solder the TTL to USB converter in place. Trim the excess pin length from the pin headers.
 1. Confirm that the jumper on the TTL to USB converter is set on 5V.
+   1. <img src="https://github.com/christopher-petzel/niam/blob/main/images/5v.jpg" width="400">
 
 There is a position for a clock crystal on the PCB. This build does not use a clock crystal but adjusts the baud rate in the Internet Adapter instead.
 
