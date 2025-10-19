@@ -10,6 +10,11 @@ This build method allows for a completely self-contained NABU and RetroNET Inter
 
 Right click on any image and select "Open Image in New Tab" to see the high resolution full size image.
 
+# Knowledge Prerequisites
+
+* Intermediate soldering skills are necessary to build the daughterboard. This is because of the large number of close pin headers which need to be soldered.
+* Basic electronic repair skills will be helpful. For example, you should know that when working on electronics that the power should be turned off, if not disconnected completely.
+
 # Bill of Materials
 
 Links are provided for reference. Feel free to purchase from wherever you see fit. 
@@ -126,4 +131,6 @@ When the NABU is powered or powered off, the RPi will also be powered or powered
 
 # Completion
 
-The hardware build for the NIAM project is complete. Install the OS and RetroNET Internet Adapter software using the [[Software]] instructions.
+The hardware build for the NIAM project is complete. Save yourself some time and do not yet install the cover on the NABU. You will need the cover off to begin the software installation so that you can connect a keyboard and monitor to the RPi.
+
+Install the OS and RetroNET Internet Adapter software using the [[Software]] instructions. 
