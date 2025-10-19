@@ -39,7 +39,7 @@ Links are provided for reference. Feel free to purchase from wherever you see fi
 The daughterboard and internal mount are two separate assemblies.
 
 ## Daughterboard
-
+. The RPi is
 Build the daughterboard from the following items in the BOM:
 
 * TTL to USB adapter daughterboard
@@ -127,10 +127,10 @@ There are 3 main operations in installation.
 
 Review all work before applying power to the NABU.
 
-When the NABU is powered or powered off, the RPi will also be powered or powered off.
+When the NABU is powered on or powered off, the RPi will also be powered on or powered off.
 
 # Completion
 
-The hardware build for the NIAM project is complete. Save yourself some time and do not yet install the cover on the NABU. You will need the cover off to begin the software installation so that you can connect a keyboard and monitor to the RPi.
+The hardware build for the NIAM is complete. Save yourself some time and do not yet install the cover on the NABU. You will need the cover off to begin the software installation, so that you can connect a keyboard and monitor to the RPi.
 
 Install the OS and RetroNET Internet Adapter software using the [[Software]] instructions. 
