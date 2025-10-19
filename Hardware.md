@@ -2,6 +2,8 @@
 
 These instructions are for physically installing and connecting a Raspberry Pi (RPi) Zero 2 W to a NABU computer by using a custom daughterboard. The daughterboard is placed between the NABU motherboard and the TR1863 UART IC. This taps into the NABU TTL data signals that would be converted to RS422 and instead converts the signals to USB.
 
+<img src="https://github.com/christopher-petzel/niam/blob/main/images/final.jpg">
+
 The project is based on two items designed by others. The daughterboard is designed by Kris Sekula of [My Geeky Hobby](https://mygeekyhobby.com/). The PCB can be purchased from PCWWay. The mount to attach the RPi to the expansion port of the NABU is designed by Will Bright and the 3D print STL file is available for free at Thingiverse. The links for both are in the BOM.
 
 This build method allows for a completely self-contained NABU and RetroNET Internet Adapter.
@@ -80,6 +82,8 @@ Assemble each item in the following order:
    1. Both +5v and GND have multiple pin pads which can be used. +5v can be connected to pin pad 2 or pin pad 4. There are many GND pads but for simplicity, connect GND to pin pad 6 or 14. The images below show the location, orientation and pin numbers of the pin pads.
       1. <img src="https://www.etechnophiles.com/wp-content/uploads/2021/11/Raspberry-Pi-Zero-2W-GPIO-Pinout.jpg" width="596">
       1. <img src="https://www.etechnophiles.com/wp-content/uploads/2023/05/GPIO-Pinout-Diagram.jpg" width="574">
+2. Trim any extra wire from the bottom on the pin pads so that the RPi will fit into the mount.
+3. Place the RPi on the RPi Zero 2 W expansion port internal mount. There is a slot on the internal side of the external wall of the mount in which the RPi will fit.
 
 
 # Installation
